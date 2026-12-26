@@ -124,6 +124,9 @@ E-commerce Sales Analysis/
 │
 └── README.md
 ```
+## Power BI Dashboard
+
+![E-commerce Sales Dashboard](dashboard.png)
 
 ## Conclusion
 This project demonstrates a complete data analytics workflow, from data cleaning and SQL analysis to interactive business reporting.
